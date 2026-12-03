@@ -8,12 +8,18 @@ public interface IFirearm
     bool TryFire();
 }
 
+/// <summary>발사 사실을 알려주는 쪽. 반동, 트레이서, 이펙트 등이 구독한다.</summary>
+public interface IShotSource
+{
+    event Action<BallisticResult> ShotFired;
+}
+
 /// <summary>
 /// 총 발사 담당. 연사 속도 관리 -> 탄도 계산 요청 -> 결과 이벤트 발행까지만 한다.
 /// 입력 읽기, 데미지 처리, 이펙트, 탄약은 이 클래스의 일이 아니므로
 /// 필요하면 각각 별도 컴포넌트가 ShotFired 이벤트를 구독해서 처리한다.
 /// </summary>
-public class Gun : MonoBehaviour, IFirearm
+public class Gun : MonoBehaviour, IFirearm, IShotSource
 {
     [Header("Aim")]
     [Tooltip("탄이 출발할 기준. 보통 플레이어 카메라 Transform. 조준점과 탄착점을 맞추기 위해 총구 대신 카메라를 쓴다.")]

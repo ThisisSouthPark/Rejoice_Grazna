@@ -46,7 +46,7 @@ public class RaycastBallistics : MonoBehaviour, IBallistics
                     Debug.DrawLine(prevPoint, hit.point, Color.red, debugDuration);
 
                 float flightTime = prevTime + stepTime * (hit.distance / length);
-                return new BallisticResult(true, hit, flightTime);
+                return new BallisticResult(true, hit, hit.point, flightTime);
             }
 
             if (drawDebugPath)
@@ -56,7 +56,7 @@ public class RaycastBallistics : MonoBehaviour, IBallistics
             prevTime = time;
         }
 
-        return new BallisticResult(false, default, maxFlightTime);
+        return new BallisticResult(false, default, prevPoint, maxFlightTime);
     }
 
     private static Vector3 PositionAt(Vector3 origin, Vector3 velocity, Vector3 gravity, float time)

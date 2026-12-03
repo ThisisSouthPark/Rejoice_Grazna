@@ -15,17 +15,20 @@ public readonly struct BallisticRequest
     }
 }
 
-/// <summary>탄도 계산 결과. 맞았는지, 맞은 정보, 비행 시간.</summary>
+/// <summary>탄도 계산 결과. 맞았는지, 맞은 정보, 탄이 도착한 지점, 비행 시간.</summary>
 public readonly struct BallisticResult
 {
     public readonly bool DidHit;
     public readonly RaycastHit Hit;
+    /// <summary>맞았으면 충돌 지점, 빗나갔으면 궤적이 끝난 지점.</summary>
+    public readonly Vector3 EndPoint;
     public readonly float FlightTime;
 
-    public BallisticResult(bool didHit, RaycastHit hit, float flightTime)
+    public BallisticResult(bool didHit, RaycastHit hit, Vector3 endPoint, float flightTime)
     {
         DidHit = didHit;
         Hit = hit;
+        EndPoint = endPoint;
         FlightTime = flightTime;
     }
 }
