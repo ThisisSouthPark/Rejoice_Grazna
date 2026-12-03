@@ -861,7 +861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AimDownSights
   sightPoint: {fileID: 651186762}
-  manualAdsOffset: {x: -0.1, y: 0.05, z: 0}
   adsFov: 45
   aimTime: 0.15
 --- !u!114 &398519053
@@ -1392,6 +1391,26 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 736034828715390337, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 736034828715390337, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 736034828715390337, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 736034828715390337, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 736034828715390337, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -180
+      objectReference: {fileID: 0}
     - target: {fileID: 810202403203865602, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -1682,31 +1701,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.018638065
+      value: 0.99978805
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.00038389117
+      value: 0.020576017
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.99961424
+      value: -0.000015800875
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.020589208
+      value: 0.000767764
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: 2.358
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 182.136
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5844286179386119151, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 0.088
       objectReference: {fileID: 0}
     - target: {fileID: 6116962540602919889, guid: d66b61a3706d56b43a58f88142d6df25, type: 3}
       propertyPath: m_Layer

@@ -22,8 +22,8 @@ public class AimDownSights : MonoBehaviour, IAimable, IAimState
     [Header("Sight")]
     [Tooltip("가늠자/조준경 중심에 둔 빈 오브젝트. 정조준 시 이 점이 화면 중앙에 맞춰진다.")]
     [SerializeField] private Transform sightPoint;
-    [Tooltip("sightPoint가 없을 때 쓰는 수동 이동량(홀더 로컬 좌표)")]
-    [SerializeField] private Vector3 manualAdsOffset = new Vector3(-0.1f, 0.05f, 0f);
+    /*[Tooltip("sightPoint가 없을 때 쓰는 수동 이동량(홀더 로컬 좌표)")]
+    [SerializeField] private Vector3 manualAdsOffset = new Vector3(-0.1f, 0.05f, 0f);*/
 
     [Header("Camera")]
     [SerializeField, Min(1f)] private float adsFov = 45f;
@@ -72,11 +72,11 @@ public class AimDownSights : MonoBehaviour, IAimable, IAimState
     /// <summary>sightPoint가 카메라 정중앙(깊이는 유지)에 오도록 하는 홀더 이동량.</summary>
     private Vector3 CalculateAdsOffset()
     {
-        if (sightPoint == null) return manualAdsOffset;
+        //if (sightPoint == null) return manualAdsOffset;
 
         Transform cam = targetCamera.transform;
         Vector3 sightInCamera = cam.InverseTransformPoint(sightPoint.position);
-        Vector3 centeredWorld = cam.TransformPoint(new Vector3(0f, -180f, sightInCamera.z));
+        Vector3 centeredWorld = cam.TransformPoint(new Vector3(0f, 180f, sightInCamera.z));
         Vector3 worldDelta = centeredWorld - sightPoint.position;
 
         return transform.parent != null
