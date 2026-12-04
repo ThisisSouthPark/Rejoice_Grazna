@@ -76,7 +76,7 @@ public class AimDownSights : MonoBehaviour, IAimable, IAimState
 
         Transform cam = targetCamera.transform;
         Vector3 sightInCamera = cam.InverseTransformPoint(sightPoint.position);
-        Vector3 centeredWorld = cam.TransformPoint(new Vector3(0f, 180f, sightInCamera.z));
+        Vector3 centeredWorld = cam.TransformPoint(new Vector3(0f, 0f, sightInCamera.z));
         Vector3 worldDelta = centeredWorld - sightPoint.position;
 
         return transform.parent != null
